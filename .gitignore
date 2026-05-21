@@ -1,0 +1,36 @@
+# Binaries
+bin/
+*.exe
+
+# Database
+*.db
+hypermarks.db
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Extension packages
+*.zip
+
+# Logs
+*.log
+
+# Test coverage
+*.out
+coverage/
+
+# Temporary
+tmp/
+temp/
